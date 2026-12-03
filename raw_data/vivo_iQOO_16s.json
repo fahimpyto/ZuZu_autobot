@@ -1,0 +1,84 @@
+{
+  "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php",
+  "name": "vivo iQOO 16s",
+  "image": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-16s.jpg",
+  "highlights": [
+    "Not announced yet\n206g, 8mm thickness\nAndroid 17, OriginOS 7\n256GB/512GB storage, no card slot",
+    "62%\n13,858 HITS",
+    "7\nBECOME A FAN",
+    "6.59\"\n1260x2750 pixels",
+    "50MP\n2160p",
+    "8/12GB RAM\nSnapdragon 8s Gen 4",
+    "7650mAh\n90W"
+  ],
+  "specs": {
+    "NETWORK": {
+      "Technology": "GSM / HSPA / 5G",
+      "2G bands": "GSM 850 / 900 / 1800 / 1900",
+      "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+      "5G bands": "SA/NSA",
+      "Speed": "HSPA, LTE, 5G"
+    },
+    "LAUNCH": {
+      "Announced": "Not announced yet",
+      "Status": "Rumored. Exp. release 2026, December"
+    },
+    "BODY": {
+      "Dimensions": "157.4 x 74.9 x 8 mm (6.20 x 2.95 x 0.31 in)",
+      "Weight": "206 g (7.27 oz)",
+      "Build": "Glass front, aluminum frame, glass back",
+      "SIM": "Nano-SIM + Nano-SIM + eSIM (max 2 at a time)",
+      "": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)"
+    },
+    "DISPLAY": {
+      "Type": "AMOLED, 1B colors, 144Hz, HDR, 1800 nits (HBM), 5000 nits (peak)",
+      "Size": "6.59 inches, 106.1 cm2 (~90.0% screen-to-body ratio)",
+      "Resolution": "1260 x 2750 pixels, 19.5:9 ratio (~459 ppi density)"
+    },
+    "PLATFORM": {
+      "OS": "Android 17, OriginOS 7, up to 5 major OS updates",
+      "Chipset": "Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm)",
+      "CPU": "Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720)",
+      "GPU": "Adreno 825"
+    },
+    "MEMORY": {
+      "Card slot": "No",
+      "Internal": "256GB 8GB RAM, 512GB 8GB RAM, 512GB 12GB RAM",
+      "": "UFS 4.1"
+    },
+    "MAIN CAMERA": {
+      "Triple": "50 MP, f/1.9, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS\n50 MP, f/2.7, 73mm (periscope telephoto), 1/1.95\", 0.8µm, PDAF, OIS, 3x optical zoom\n8 MP, f/2.2, 15mm, 115˚ (ultrawide), 1/4.0\", 1.12µm",
+      "Features": "LED flash, panorama, HDR",
+      "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS"
+    },
+    "SELFIE CAMERA": {
+      "Single": "32 MP",
+      "Features": "HDR",
+      "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS"
+    },
+    "SOUND": {
+      "Loudspeaker": "Yes, with stereo speakers",
+      "3.5mm jack": "No"
+    },
+    "COMMS": {
+      "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+      "Bluetooth": "6.0, A2DP, LE, aptX HD",
+      "Positioning": "GPS, GLONASS, GALILEO, BDS, QZSS, NavIC",
+      "NFC": "Yes",
+      "Infrared port": "Yes",
+      "Radio": "No",
+      "USB": "USB Type-C 2.0, OTG"
+    },
+    "FEATURES": {
+      "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+    },
+    "BATTERY": {
+      "Type": "Si/C Li-Ion 7650 mAh",
+      "Charging": "90W wired\nReverse wired\nBypass charging"
+    },
+    "MISC": {
+      "Colors": "Gray, Silver",
+      "Models": "I2606"
+    }
+  }
+}
