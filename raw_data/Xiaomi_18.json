@@ -1,0 +1,85 @@
+{
+  "url": "https://www.gsmarena.com/xiaomi_18_5g-15118.php",
+  "name": "Xiaomi 18",
+  "image": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-18-.jpg",
+  "highlights": [
+    "Not announced yet\n\nAndroid 17, HyperOS 4\n256GB/512GB/1TB storage, no card slot",
+    "32%\n7,614 HITS",
+    "21\nBECOME A FAN",
+    "6.4\"\n1120x2436 pixels",
+    "200MP\n4320p",
+    "12/16GB RAM\nSnapdragon 8 Elite Gen 6",
+    "7200mAh\n100W50W"
+  ],
+  "specs": {
+    "NETWORK": {
+      "Technology": "GSM / HSPA / LTE / 5G",
+      "2G bands": "GSM 850 / 900 / 1800 / 1900",
+      "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+      "4G bands": "LTE",
+      "5G bands": "SA/NSA",
+      "Speed": "HSPA, LTE, 5G"
+    },
+    "LAUNCH": {
+      "Announced": "Not announced yet",
+      "Status": "Rumored"
+    },
+    "BODY": {
+      "Dimensions": "-",
+      "Weight": "-",
+      "Build": "Glass front, aluminum frame, glass back",
+      "SIM": "Nano-SIM + Nano-SIM",
+      "": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+    },
+    "DISPLAY": {
+      "Type": "LTPO AMOLED, 68B colors, 2160Hz PWM, 120Hz, Dolby Vision, HDR Vivid, HDR10+",
+      "Size": "6.4 inches, 100.3 cm2",
+      "Resolution": "1120 x 2436 pixels, 19.5:9 ratio (~419 ppi density)"
+    },
+    "PLATFORM": {
+      "OS": "Android 17, HyperOS 4",
+      "Chipset": "Qualcomm SM8950 Snapdragon 8 Elite Gen 6 (2 nm)",
+      "CPU": "Octa-core (2x5.0 GHz Prime + 6x4.0 GHz Performance)",
+      "GPU": "Adreno 845"
+    },
+    "MEMORY": {
+      "Card slot": "No",
+      "Internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM",
+      "": "UFS 4.1"
+    },
+    "MAIN CAMERA": {
+      "Triple": "200 MP, f/1.7, 23mm (wide), 1/1.28\", 0.61µm, multi-directional PDAF, OIS (CIPA 7.0) 200 MP, f/2.4, 75mm (periscope telephoto), 1/1.56\", 0.5µm, multi-directional PDAF (12cm - ∞), OIS, 3.2x optical zoom\n50 MP, f/2.4, 17mm, 102˚ (ultrawide), 1/2.76\", 0.64µm",
+      "Features": "Laser AF, color spectrum sensor, Leica lens, Dual-LED dual-tone flash, HDR, panorama",
+      "Video": "8K@30fps (HDR), 4K@30/60fps (HDR10+, 10-bit Dolby Vision HDR, 10-bit LOG), 1080p@30/60/120/240/960fps, 720p@1920fps, gyro-EIS"
+    },
+    "SELFIE CAMERA": {
+      "Single": "50 MP, f/2.2, 21mm (wide), 1/2.88\", 0.61µm, PDAF",
+      "Features": "HDR, panorama",
+      "Video": "4K@30/60fps, 1080p@30/60fps, HDR10+, gyro-EIS"
+    },
+    "SOUND": {
+      "Loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+      "3.5mm jack": "No",
+      "": "24-bit/192kHz Hi-Res & Hi-Res wireless audio\nSnapdragon sound"
+    },
+    "COMMS": {
+      "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, Wi-Fi Direct",
+      "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5, MIHC",
+      "Positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC (L5), GLONASS",
+      "NFC": "Yes",
+      "Infrared port": "Yes",
+      "Radio": "No",
+      "USB": "USB Type-C 3.2, Display Port, OTG"
+    },
+    "FEATURES": {
+      "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass, barometer"
+    },
+    "BATTERY": {
+      "Type": "Si/C Li-Ion 7200 mAh",
+      "Charging": "100W wired, PD3.0, QC3+, 100W PPS\n50W wireless\n27W reverse wireless"
+    },
+    "MISC": {
+      "Colors": "White, Gray, Purple"
+    }
+  }
+}

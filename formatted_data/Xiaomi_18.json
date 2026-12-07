@@ -1,0 +1,70 @@
+{
+  "Camera": {
+    "Rear:": "200 MP, f/1.7, 23mm (wide), 1/1.28\", 0.61µm, multi-directional PDAF, OIS (CIPA 7.0) 200 MP, f/2.4, 75mm (periscope telephoto), 1/1.56\", 0.5µm, multi-directional PDAF (12cm - ∞), OIS, 3.2x optical zoom",
+    "Flash:": "Laser AF, color spectrum sensor, Leica lens, Dual-LED dual-tone flash, HDR, panorama",
+    "Front:": "50 MP, f/2.2, 21mm (wide), 1/2.88\", 0.61µm, PDAF",
+    "Folded:": "",
+    "Main camera:": "200 MP, f/1.7, 23mm (wide), 1/1.28\", 0.61µm, multi-directional PDAF, OIS (CIPA 7.0) 200 MP, f/2.4, 75mm (periscope telephoto), 1/1.56\", 0.5µm, multi-directional PDAF (12cm - ∞), OIS, 3.2x optical zoom",
+    "Second camera:": "50 MP, f/2.4, 17mm, 102˚ (ultrawide), 1/2.76\", 0.64µm",
+    "Third camera:": "",
+    "Specifications:": "Aperture size: F/1.7 Focal Length: 23mm",
+    "Video recording:": "8K@30fps (HDR), 4K@30/60fps (HDR10+, 10-bit Dolby Vision HDR, 10-bit LOG), 1080p@30/60/120/240/960fps, 720p@1920fps, gyro-EIS"
+  },
+  "Design": {
+    "Keys:": "Right: Volume control, Lock/Unlock key",
+    "Colors:": "White, Gray, Purple",
+    "Folded:": "",
+    "Weight:": "-",
+    "Materials:": "Glass front, aluminum frame, glass back",
+    "Biometrics:": "Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass, barometer",
+    "Dimensions:": "-",
+    "Resistance:": "IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)"
+  },
+  "Battery": {
+    "Type:": "Si/C Li-Ion",
+    "Capacity:": "7200 mAh",
+    "Charging:": "100W wired, PD3.0, QC3+, 100W PPS\n50W wireless\n27W reverse wireless",
+    "Max charge speed:": "Wired: 100WWireless: 50W"
+  },
+  "Display": {
+    "Size:": "6.4 inches",
+    "Features:": "Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass, barometer",
+    "Resolution:": "1120 x 2436 pixels, 19.5:9 ratio (~419 ppi density)",
+    "Technology:": "LTPO AMOLED",
+    "Refresh rate:": "2160Hz",
+    "Screen-to-body:": "",
+    "Peak brightness:": "",
+    "Front cover display:": ""
+  },
+  "Cellular": {
+    "Technology:": "GSM / HSPA / LTE / 5G",
+    "2G bands:": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands:": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands:": "LTE",
+    "5G bands:": "SA/NSA",
+    "SIM type:": "Nano-SIM + Nano-SIM"
+  },
+  "Hardware": {
+    "OS:": "Android 17, HyperOS 4",
+    "GPU:": "Adreno 845",
+    "RAM:": "12GB",
+    "Processor:": "Qualcomm SM8950 Snapdragon 8 Elite Gen 6 (2 nm)",
+    "Device type:": "Smartphone",
+    "Internal storage:": "256GB (UFS), not expandable"
+  },
+  "Multimedia": {
+    "Speakers:": "Yes, with stereo speakers (with Dolby Atmos)",
+    "Headphones:": "No",
+    "Screen mirroring:": "Wireless screen share",
+    "Additional microphone(s):": ""
+  },
+  "Connectivity & Features": {
+    "USB:": "USB Type-C 3.2, Display Port, OTG",
+    "Other:": "NFC, Infrared",
+    "Wi-Fi:": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, Wi-Fi Direct",
+    "Sensors:": "Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass, barometer",
+    "Features:": "USB Type-C 3.2, Display Port, OTG",
+    "Location:": "GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC (L5), GLONASS",
+    "Bluetooth:": "6.0, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5, MIHC"
+  }
+}
