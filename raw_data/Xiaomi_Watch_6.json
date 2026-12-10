@@ -1,0 +1,78 @@
+{
+  "url": "https://www.gsmarena.com/xiaomi_watch_6-15124.php",
+  "name": "Xiaomi Watch 6",
+  "image": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-watch6.jpg",
+  "highlights": [
+    "Released 2026, December 10\n47g, 11.7mm thickness\nHyperOS 4\n32GB storage, no card slot",
+    "7.4%\n1,804 HITS",
+    "0\nBECOME A FAN",
+    "1.54\"\n480x480 pixels",
+    "NO",
+    "2GB RAM\nSnapdragon W5 Gen 1",
+    "1200mAh"
+  ],
+  "specs": {
+    "NETWORK": {
+      "Technology": "GSM / HSPA / LTE",
+      "2G bands": "GSM 850 / 900 / 1800 / 1900 - cellular model only",
+      "3G bands": "HSDPA - cellular model only",
+      "4G bands": "LTE - cellular model only",
+      "Speed": "HSPA, LTE - cellular model only",
+      "GPRS": "No",
+      "EDGE": "No"
+    },
+    "LAUNCH": {
+      "Announced": "2026, December 10",
+      "Status": "Available. Released 2026, December 10"
+    },
+    "BODY": {
+      "Dimensions": "46 x 46 x 11.7 mm (1.81 x 1.81 x 0.46 in)",
+      "Weight": "47 g (1.66 oz)",
+      "Build": "Sapphire crystal front, titanium case",
+      "SIM": "eSIM (market/region dependent) - cellular model only",
+      "": "Waterproof (5ATM)\nECG certified"
+    },
+    "DISPLAY": {
+      "Type": "AMOLED, 1500 nits (HBM), 3000 nits (peak)",
+      "Size": "1.54 inches, 15.4 cm2 (~72.7% screen-to-body ratio)",
+      "Resolution": "480 x 480 pixels, 1:1 ratio (~311 ppi density)",
+      "Protection": "Sapphire Glass"
+    },
+    "PLATFORM": {
+      "OS": "HyperOS 4",
+      "Chipset": "Qualcomm Snapdragon W5 Gen 1 (4 nm)",
+      "CPU": "Dual-core"
+    },
+    "MEMORY": {
+      "Card slot": "No",
+      "Internal": "32GB 2GB RAM"
+    },
+    "CAMERA": {
+      "": "No"
+    },
+    "SOUND": {
+      "Loudspeaker": "Yes",
+      "3.5mm jack": "No"
+    },
+    "COMMS": {
+      "WLAN": "Yes, 2.4 GHz",
+      "Bluetooth": "5.4, A2DP, LE",
+      "Positioning": "GPS (L1+L5), BDS, GALILEO, QZSS, GLONASS",
+      "NFC": "Yes (market/region dependent)",
+      "Radio": "No",
+      "USB": "No"
+    },
+    "FEATURES": {
+      "Sensors": "Accelerometer, gyro, compass, barometer, heart rate, SpO2, EMG",
+      "": "Improved PPG/SpO2/HRV module with consistent 98.8% accuracy"
+    },
+    "BATTERY": {
+      "Type": "Si/C Li-Po 1200 mAh"
+    },
+    "MISC": {
+      "Colors": "Black, Gray",
+      "Models": "M2609W1, M2522W1",
+      "Price": "About 350 EUR"
+    }
+  }
+}
