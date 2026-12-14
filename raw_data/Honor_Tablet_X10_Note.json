@@ -1,0 +1,78 @@
+{
+  "url": "https://www.gsmarena.com/honor_tablet_x10_note_5g-15127.php",
+  "name": "Honor Tablet X10 Note",
+  "image": "https://fdn2.gsmarena.com/vv/bigpic/honor-tablet-x10-note.jpg",
+  "highlights": [
+    "Not announced yet\n\nEMUI 16\n128GB/256GB/512GB storage, no card slot",
+    "8.6%\n2,186 HITS",
+    "3\nBECOME A FAN",
+    "7.5\"\n1080x1920 pixels",
+    "50MP\n1080p",
+    "8GB RAM\nSnapdragon 4 Gen 2",
+    "8800mAh"
+  ],
+  "specs": {
+    "NETWORK": {
+      "Technology": "GSM / HSPA / LTE / 5G",
+      "2G bands": "GSM 850 / 900 / 1800 / 1900",
+      "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+      "4G bands": "LTE",
+      "5G bands": "SA/NSA",
+      "Speed": "HSPA, LTE, 5G"
+    },
+    "LAUNCH": {
+      "Announced": "Not announced yet",
+      "Status": "Rumored"
+    },
+    "BODY": {
+      "Dimensions": "-",
+      "Weight": "-",
+      "SIM": "Nano-SIM"
+    },
+    "DISPLAY": {
+      "Type": "IPS LCD, 120Hz",
+      "Size": "7.5 inches, 155.1 cm2",
+      "Resolution": "1080 x 1920 pixels, 16:9 ratio (~294 ppi density)"
+    },
+    "PLATFORM": {
+      "OS": "EMUI 16",
+      "Chipset": "Qualcomm SM4450 Snapdragon 4 Gen 2 (4 nm)",
+      "CPU": "Octa-core (2x2.2 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)",
+      "GPU": "Adreno 613"
+    },
+    "MEMORY": {
+      "Card slot": "No",
+      "Internal": "128GB 8GB RAM, 256GB 8GB RAM, 512GB 8GB RAM"
+    },
+    "MAIN CAMERA": {
+      "Single": "50 MP, PDAF",
+      "Features": "LED flash, HDR, panorama",
+      "Video": "Yes"
+    },
+    "SELFIE CAMERA": {
+      "Single": "Yes",
+      "Video": "Yes"
+    },
+    "SOUND": {
+      "Loudspeaker": "Yes, with stereo speakers",
+      "3.5mm jack": "Unspecified"
+    },
+    "COMMS": {
+      "WLAN": "Yes",
+      "Bluetooth": "Yes",
+      "Positioning": "GPS",
+      "NFC": "Yes",
+      "Radio": "No",
+      "USB": "USB Type-C 2.0, OTG"
+    },
+    "FEATURES": {
+      "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+    },
+    "BATTERY": {
+      "Type": "8800 mAh"
+    },
+    "MISC": {
+      "Colors": "Black, White, Red"
+    }
+  }
+}
