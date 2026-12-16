@@ -1,0 +1,71 @@
+{
+  "url": "https://www.gsmarena.com/ulefone_armor_watch_2_pro-15128.php",
+  "name": "Ulefone Armor Watch 2 Pro",
+  "image": "https://fdn2.gsmarena.com/vv/bigpic/ulefone-armor-watch2-pro.jpg",
+  "highlights": [
+    "Released 2026, December\n56.7g, 14mm thickness\nProprietary OS\n256MB 4MB RAM storage, no card slot",
+    "5.7%\n1,140 HITS",
+    "1\nBECOME A FAN",
+    "1.43\"\n466x466 pixels",
+    "NO",
+    "4MB RAM",
+    "500mAh"
+  ],
+  "specs": {
+    "NETWORK": {
+      "Technology": "No cellular connectivity",
+      "2G bands": "N/A",
+      "3G bands": "N/A",
+      "4G bands": "N/A",
+      "GPRS": "No",
+      "EDGE": "No"
+    },
+    "LAUNCH": {
+      "Announced": "2026, December",
+      "Status": "Available. Released 2026, December"
+    },
+    "BODY": {
+      "Dimensions": "57.5 x 51.9 x 14 mm (2.26 x 2.04 x 0.55 in)",
+      "Weight": "56.7 g (2.01 oz)",
+      "SIM": "No",
+      "": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min)\nMIL-STD-810H compliant\nWaterproof (5ATM)"
+    },
+    "DISPLAY": {
+      "Type": "AMOLED, 600 nits",
+      "Size": "1.43 inches",
+      "Resolution": "466 x 466 pixels (~461 ppi density)",
+      "Protection": "Corning Gorilla Glass 3"
+    },
+    "PLATFORM": {
+      "OS": "Proprietary OS"
+    },
+    "MEMORY": {
+      "Card slot": "No",
+      "Internal": "256MB 4MB RAM"
+    },
+    "CAMERA": {
+      "": "No"
+    },
+    "SOUND": {
+      "Loudspeaker": "Yes",
+      "3.5mm jack": "No"
+    },
+    "COMMS": {
+      "WLAN": "No",
+      "Bluetooth": "5.3",
+      "Positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+      "NFC": "No",
+      "Radio": "No",
+      "USB": "No"
+    },
+    "FEATURES": {
+      "Sensors": "Accelerometer, compass, heart rate, SpO2, altimeter, barometer"
+    },
+    "BATTERY": {
+      "Type": "Li-Po 500 mAh"
+    },
+    "MISC": {
+      "Colors": "Black"
+    }
+  }
+}
