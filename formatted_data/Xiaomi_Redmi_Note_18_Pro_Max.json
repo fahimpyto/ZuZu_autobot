@@ -1,0 +1,70 @@
+{
+  "Camera": {
+    "Rear:": "50 MP, f/1.6, (wide), 1/1.95\", 0.8µm, PDAF, OIS",
+    "Flash:": "LED flash, HDR, panorama",
+    "Front:": "32 MP, f/2.2, 22mm (wide), 1/3.6\", 0.61µm",
+    "Folded:": "",
+    "Main camera:": "50 MP, f/1.6, (wide), 1/1.95\", 0.8µm, PDAF, OIS",
+    "Second camera:": "2 MP, f/2.4, (macro)",
+    "Third camera:": "",
+    "Specifications:": "Aperture size: F/1.6",
+    "Video recording:": "4K@30fps, 1080p@30/60/120fps, gyro-EIS, OIS"
+  },
+  "Design": {
+    "Keys:": "Right: Volume control, Lock/Unlock key",
+    "Colors:": "Gray, White, Red, Blue",
+    "Folded:": "",
+    "Weight:": "229 g or 231 g (8.11 oz)",
+    "Materials:": "Glass front (Gorilla Glass Victus 2), plastic back, plastic frame",
+    "Biometrics:": "Fingerprint (under display, optical), accelerometer, gyro, compass, proximity (ultrasound)",
+    "Dimensions:": "163.5 x 78.3 x 8.5 mm (6.44 x 3.08 x 0.33 in)",
+    "Resistance:": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)\nManufacturer-rated water-resistance (up to 2m for 72 hours)\nDrop resistant up to 3m"
+  },
+  "Battery": {
+    "Type:": "Si/C Li-Ion",
+    "Capacity:": "10080 mAh",
+    "Charging:": "67W wired, PD3.0, PPS\n22.5W reverse wired",
+    "Max charge speed:": "Wired: 67W"
+  },
+  "Display": {
+    "Size:": "6.83 inches",
+    "Features:": "Fingerprint (under display, optical), accelerometer, gyro, compass, proximity (ultrasound)",
+    "Resolution:": "1280 x 2772 pixels, 19.5:9 ratio (~447 ppi density)",
+    "Technology:": "AMOLED",
+    "Refresh rate:": "120Hz",
+    "Screen-to-body:": "",
+    "Peak brightness:": "3500 cd/m2 (nit)",
+    "Front cover display:": ""
+  },
+  "Cellular": {
+    "Technology:": "GSM / HSPA / LTE / 5G",
+    "2G bands:": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands:": "HSDPA 800 / 850 / 900 / 1700(AWS) / 2100",
+    "4G bands:": "1, 3, 4, 5, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+    "5G bands:": "1, 3, 5, 8, 18, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA",
+    "SIM type:": "Nano-SIM + Nano-SIM"
+  },
+  "Hardware": {
+    "OS:": "Android 17, HyperOS 4",
+    "GPU:": "Mali-G615 MC2",
+    "RAM:": "8GB",
+    "Processor:": "Mediatek Dimensity 7550-Ultra (4 nm)",
+    "Device type:": "Smartphone",
+    "Internal storage:": "128GB (UFS), not expandable"
+  },
+  "Multimedia": {
+    "Speakers:": "Yes, with stereo speakers (with Dolby Atmos)",
+    "Headphones:": "No",
+    "Screen mirroring:": "Wireless screen share",
+    "Additional microphone(s):": ""
+  },
+  "Connectivity & Features": {
+    "USB:": "USB Type-C 2.0, OTG",
+    "Other:": "NFC, Infrared",
+    "Wi-Fi:": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+    "Sensors:": "Fingerprint (under display, optical), accelerometer, gyro, compass, proximity (ultrasound)",
+    "Features:": "USB Type-C 2.0, OTG",
+    "Location:": "GPS, GALILEO, GLONASS, BDS, QZSS, NavlC",
+    "Bluetooth:": "6.0, A2DP, LE, LHDC 5.0, ASHA"
+  }
+}
