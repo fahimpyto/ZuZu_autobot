@@ -1,0 +1,84 @@
+{
+  "url": "https://www.gsmarena.com/vivo_y700_pro_max_5g_(china)-15182.php",
+  "name": "vivo Y700 Pro Max",
+  "image": "https://fdn2.gsmarena.com/vv/bigpic/vivo-y700-pro-max-1.jpg",
+  "highlights": [
+    "Not announced yet\n\nAndroid 17, OriginOS 7\n128GB/256GB/512GB storage, no card slot",
+    "0.3%\n610 HITS",
+    "1\nBECOME A FAN",
+    "6.83\"\n1260x2800 pixels",
+    "50MP\n1080p",
+    "8/12GB RAM\nDimensity 7400 Full-Power Edition",
+    "12300mAh\n90W"
+  ],
+  "specs": {
+    "NETWORK": {
+      "Technology": "GSM / HSPA / LTE / 5G",
+      "2G bands": "GSM 850 / 900 / 1800 / 1900",
+      "3G bands": "HSDPA 800 / 850 / 900 / 2100",
+      "4G bands": "LTE",
+      "5G bands": "SA/NSA",
+      "Speed": "HSPA, LTE, 5G"
+    },
+    "LAUNCH": {
+      "Announced": "Not announced yet",
+      "Status": "Rumored. Exp. release 2026, December"
+    },
+    "BODY": {
+      "Dimensions": "-",
+      "Weight": "-",
+      "Build": "Glass front, aluminum frame, glass back",
+      "SIM": "Nano-SIM + Nano-SIM",
+      "": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 6m for 24 hours)"
+    },
+    "DISPLAY": {
+      "Type": "AMOLED, 1B colors, 120Hz, 4320Hz PWM",
+      "Size": "6.83 inches, 112.6 cm2",
+      "Resolution": "1260 x 2800 pixels, 20:9 ratio (~450 ppi density)"
+    },
+    "PLATFORM": {
+      "OS": "Android 17, OriginOS 7",
+      "Chipset": "MediaTek Dimensity 7400 Full-Power Edition (4 nm)",
+      "CPU": "Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+      "GPU": "Mali-G615 MC2"
+    },
+    "MEMORY": {
+      "Card slot": "No",
+      "Internal": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 8GB RAM, 512GB 12GB RAM",
+      "": "UFS"
+    },
+    "MAIN CAMERA": {
+      "Single": "50 MP, f/1.8, (wide), 1/1.95\", PDAF, OIS",
+      "Features": "LED flash, panorama, HDR",
+      "Video": "1080p, gyro-EIS"
+    },
+    "SELFIE CAMERA": {
+      "Single": "32 MP, f/2.5, (wide)",
+      "Features": "Panorama",
+      "Video": "1080p"
+    },
+    "SOUND": {
+      "Loudspeaker": "Yes, with stereo speakers",
+      "3.5mm jack": "No"
+    },
+    "COMMS": {
+      "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+      "Bluetooth": "5.4, A2DP, LE, aptX HD",
+      "Positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+      "NFC": "Yes",
+      "Infrared port": "Yes",
+      "Radio": "No",
+      "USB": "USB Type-C 2.0, OTG"
+    },
+    "FEATURES": {
+      "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+    },
+    "BATTERY": {
+      "Type": "Si/C Li-Ion 12300 mAh",
+      "Charging": "90W wired\n27W reverse wired"
+    },
+    "MISC": {
+      "Colors": "Black, Burgundy, Beige"
+    }
+  }
+}
