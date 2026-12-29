@@ -1,0 +1,83 @@
+{
+  "url": "https://www.gsmarena.com/realme_17_ultra_5g-15184.php",
+  "name": "Realme 17 Ultra",
+  "image": "https://fdn2.gsmarena.com/vv/bigpic/realme-17-ultra-.jpg",
+  "highlights": [
+    "Not announced yet\n\nAndroid 17\n256GB/512GB storage, no card slot",
+    "32%\n7,123 HITS",
+    "12\nBECOME A FAN",
+    "6.78\"\n1272x2772 pixels",
+    "200MP\n2160p",
+    "12/16GB RAM\nSnapdragon 8 Gen 5",
+    "8700mAh\n100W"
+  ],
+  "specs": {
+    "NETWORK": {
+      "Technology": "GSM / HSPA / LTE / 5G",
+      "2G bands": "GSM 850 / 900 / 1800 / 1900",
+      "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+      "4G bands": "LTE",
+      "5G bands": "SA/NSA",
+      "Speed": "HSPA, LTE, 5G"
+    },
+    "LAUNCH": {
+      "Announced": "Not announced yet",
+      "Status": "Rumored"
+    },
+    "BODY": {
+      "Dimensions": "-",
+      "Weight": "-",
+      "Build": "Glass front, aluminum frame, glass-fiber reinforced plastic back or glass back",
+      "SIM": "Nano-SIM + Nano-SIM",
+      "": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)"
+    },
+    "DISPLAY": {
+      "Type": "AMOLED, 1B colors, 185Hz, 3840Hz PWM, HDR10+, HDR Vivid, 1000 nits (HBM), 2000 nits (peak)",
+      "Size": "6.78 inches, 112.4 cm2",
+      "Resolution": "1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)"
+    },
+    "PLATFORM": {
+      "OS": "Android 17",
+      "Chipset": "Qualcomm SM8845 Snapdragon 8 Gen 5 (3 nm)",
+      "CPU": "Octa-core (2x3.8 GHz Oryon V3 Phoenix L + 6x3.32 GHz Oryon V3 Phoenix M)",
+      "GPU": "Adreno 829"
+    },
+    "MEMORY": {
+      "Card slot": "No",
+      "Internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM",
+      "": "UFS 4.1"
+    },
+    "MAIN CAMERA": {
+      "Triple": "200 MP, f/1.8, 23mm (wide), 1/1.56\", 0.5µm, PDAF, OIS\n50 MP, (periscope telephoto), PDAF, OIS, 3.5x optical zoom\n8 MP, f/2.2, 16mm, 112˚ (ultrawide), 1/4.0\", 1.12µm",
+      "Features": "Color spectrum sensor, LED flash, HDR, panorama",
+      "Video": "4K, 1080p, gyro-EIS, OIS"
+    },
+    "SELFIE CAMERA": {
+      "Single": "32 MP, (wide)",
+      "Video": "Yes"
+    },
+    "SOUND": {
+      "Loudspeaker": "Yes, with stereo speakers",
+      "3.5mm jack": "No"
+    },
+    "COMMS": {
+      "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+      "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5",
+      "Positioning": "GPS (L1+L5), BDS, GALILEO, QZSS, GLONASS, NavIC",
+      "NFC": "Yes",
+      "Infrared port": "Yes",
+      "Radio": "No",
+      "USB": "USB Type-C 2.0, OTG, accessory connector pins (on the back)"
+    },
+    "FEATURES": {
+      "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass"
+    },
+    "BATTERY": {
+      "Type": "Si/C Li-Ion 8700 mAh",
+      "Charging": "100W wired, 44W/100W UFCS, 55W PPS, 13.5W PD/QC\nReverse wired"
+    },
+    "MISC": {
+      "Colors": "Burgundy, White"
+    }
+  }
+}

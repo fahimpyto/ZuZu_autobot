@@ -1,0 +1,83 @@
+{
+  "url": "https://www.gsmarena.com/vivo_iqoo_16r_5g-15183.php",
+  "name": "vivo iQOO 16r",
+  "image": "https://fdn2.gsmarena.com/vv/bigpic/vivo-iqoo-16r-1.jpg",
+  "highlights": [
+    "Not announced yet\n214g, 8.3mm thickness\nAndroid 17, OriginOS 7\n256GB/512GB storage, no card slot",
+    "18%\n4,110 HITS",
+    "9\nBECOME A FAN",
+    "6.59\"\n1260x2750 pixels",
+    "200MP\n2160p",
+    "12/16GB RAM\nDimensity 9500M",
+    "9100mAh\n100W"
+  ],
+  "specs": {
+    "NETWORK": {
+      "Technology": "GSM / HSPA / LTE / 5G",
+      "2G bands": "GSM 850 / 900 / 1800 / 1900",
+      "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+      "4G bands": "LTE",
+      "5G bands": "SA/NSA",
+      "Speed": "HSPA, LTE, 5G"
+    },
+    "LAUNCH": {
+      "Announced": "Not announced yet",
+      "Status": "Rumored"
+    },
+    "BODY": {
+      "Dimensions": "157.6 x 74.8 x 8.3 mm (6.20 x 2.94 x 0.33 in)",
+      "Weight": "214 g (7.55 oz)",
+      "Build": "Glass front, glass back or glass-fiber reinforced plastic back, aluminum frame",
+      "SIM": "Nano-SIM + Nano-SIM",
+      "": "IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min)"
+    },
+    "DISPLAY": {
+      "Type": "AMOLED, 1B colors, 144Hz, HDR10+, 4320Hz PWM, 5000 nits (peak)",
+      "Size": "6.59 inches, 106.1 cm2 (~90.0% screen-to-body ratio)",
+      "Resolution": "1260 x 2750 pixels, 19.5:9 ratio (~459 ppi density)"
+    },
+    "PLATFORM": {
+      "OS": "Android 17, OriginOS 7",
+      "Chipset": "MediaTek Dimensity 9500M (3 nm)",
+      "CPU": "Octa-core (1x4.21 GHz & 3x3.5 GHz & 4x2.7 GHz)",
+      "GPU": "ARM G1-Ultra"
+    },
+    "MEMORY": {
+      "Card slot": "No",
+      "Internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM",
+      "": "UFS"
+    },
+    "MAIN CAMERA": {
+      "Triple": "200 MP, f/1.9, (wide), PDAF, OIS\n50 MP, f/2.7, 73mm (periscope telephoto), 1/1.95\", 0.8µm, PDAF, OIS, 3x optical zoom\n8 MP, f/2.2, 15mm, 115˚ (ultrawide), 1/4.0\", 1.12µm",
+      "Features": "Color spectrum sensor, LED flash, HDR, panorama",
+      "Video": "4K@30/60fps, 1080p@30/60/120/240fps, gyro-EIS, OIS, HDR"
+    },
+    "SELFIE CAMERA": {
+      "Single": "32 MP, f/2.2, (wide)",
+      "Video": "4K, 1080p"
+    },
+    "SOUND": {
+      "Loudspeaker": "Yes, with stereo speakers",
+      "3.5mm jack": "No"
+    },
+    "COMMS": {
+      "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, tri-band",
+      "Bluetooth": "6.0, A2DP, LE, aptX HD",
+      "Positioning": "GPS (L1+L5), BDS, GALILEO, QZSS, GLONASS, NavIC",
+      "NFC": "Yes",
+      "Infrared port": "Yes",
+      "Radio": "No",
+      "USB": "USB Type-C 2.0, OTG"
+    },
+    "FEATURES": {
+      "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass"
+    },
+    "BATTERY": {
+      "Type": "Si/C Li-Ion 9100 mAh",
+      "Charging": "100W wired\nReverse wired\nBypass charging"
+    },
+    "MISC": {
+      "Colors": "White, Gray"
+    }
+  }
+}
