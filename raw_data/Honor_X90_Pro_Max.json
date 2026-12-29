@@ -1,0 +1,83 @@
+{
+  "url": "https://www.gsmarena.com/honor_x90_pro_max_5g-15190.php",
+  "name": "Honor X90 Pro Max",
+  "image": "https://fdn2.gsmarena.com/vv/bigpic/honor-x90-pro-max.jpg",
+  "highlights": [
+    "Not announced yet\n\nAndroid 16, MagicOS 10\n128GB/256GB/512GB storage, no card slot",
+    "16%\n5,397 HITS",
+    "9\nBECOME A FAN",
+    "7.0\"\n1280x2788 pixels",
+    "50MP\n2160p",
+    "8/12GB RAM\nDimensity 7550 Elite",
+    "13500mAh\n90W"
+  ],
+  "specs": {
+    "NETWORK": {
+      "Technology": "GSM / HSPA / LTE / 5G",
+      "2G bands": "GSM 850 / 900 / 1800 / 1900",
+      "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+      "4G bands": "LTE",
+      "5G bands": "SA/NSA",
+      "Speed": "HSPA, LTE, 5G"
+    },
+    "LAUNCH": {
+      "Announced": "Not announced yet",
+      "Status": "Rumored"
+    },
+    "BODY": {
+      "Dimensions": "-",
+      "Weight": "-",
+      "Build": "Glass front, plastic frame, plastic back or silicone polymer back (eco leather)",
+      "SIM": "Nano-SIM + Nano-SIM",
+      "": "IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 10m)\nDrop resistant up to 1.2m"
+    },
+    "DISPLAY": {
+      "Type": "AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR, 2000 nits (HBM), 10000 nits (local HDR peak)",
+      "Size": "7.0 inches, 119.9 cm2",
+      "Resolution": "1280 x 2788 pixels, 19.5:9 ratio (~438 ppi density)",
+      "Protection": "Aluminosilicate glass"
+    },
+    "PLATFORM": {
+      "OS": "Android 16, MagicOS 10",
+      "Chipset": "Mediatek Dimensity 7550 Elite",
+      "CPU": "Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+      "GPU": "Mali-G615 MC2"
+    },
+    "MEMORY": {
+      "Card slot": "No",
+      "Internal": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 8GB RAM, 512GB 12GB RAM"
+    },
+    "MAIN CAMERA": {
+      "Single": "50 MP, f/1.9, (wide), PDAF, OIS (CIPA 6.0)",
+      "Features": "LED flash, panorama, HDR",
+      "Video": "4K, 1080p, gyro-EIS, OIS"
+    },
+    "SELFIE CAMERA": {
+      "Single": "8 MP, f/2.0, (wide)",
+      "Video": "1080p"
+    },
+    "SOUND": {
+      "Loudspeaker": "Yes, with stereo speakers",
+      "3.5mm jack": "No"
+    },
+    "COMMS": {
+      "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+      "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA",
+      "Positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS",
+      "NFC": "Yes",
+      "Infrared port": "Yes",
+      "Radio": "No",
+      "USB": "USB Type-C 2.0, OTG"
+    },
+    "FEATURES": {
+      "Sensors": "Fingerprint (under display, optical), accelerometer, compass, gyro, proximity (ultrasound)"
+    },
+    "BATTERY": {
+      "Type": "Si/C Li-Po 13500 mAh",
+      "Charging": "90W wired\n27W reverse wired"
+    },
+    "MISC": {
+      "Colors": "Black, White, Red"
+    }
+  }
+}

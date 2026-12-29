@@ -1,0 +1,82 @@
+{
+  "url": "https://www.gsmarena.com/honor_x6f-15189.php",
+  "name": "Honor X6f",
+  "image": "https://fdn2.gsmarena.com/vv/bigpic/honor-x6f.jpg",
+  "highlights": [
+    "Released 2026, December\n189g, 8.4mm thickness\nAndroid 16\n128GB storage, no card slot",
+    "11%\n3,655 HITS",
+    "0\nBECOME A FAN",
+    "6.75\"\n720x1600 pixels",
+    "50MP\n1080p",
+    "6/8GB RAM\nHelio G81 Ultra",
+    "7000mAh\n45W"
+  ],
+  "specs": {
+    "NETWORK": {
+      "Technology": "GSM / HSPA / LTE",
+      "2G bands": "GSM 850 / 900 / 1800 / 1900",
+      "3G bands": "HSDPA 850 / 900 / 2100",
+      "4G bands": "LTE",
+      "Speed": "HSPA, LTE"
+    },
+    "LAUNCH": {
+      "Announced": "2026, December",
+      "Status": "Available. Released 2026, December"
+    },
+    "BODY": {
+      "Dimensions": "166.9 x 76.8 x 8.4 mm (6.57 x 3.02 x 0.33 in)",
+      "Weight": "189 g (6.67 oz)",
+      "Build": "Glass front, plastic back, plastic frame",
+      "SIM": "Nano-SIM + Nano-SIM",
+      "": "IP64 dust tight and water resistant (water splashes)"
+    },
+    "DISPLAY": {
+      "Type": "TFT LCD, 120Hz",
+      "Size": "6.75 inches, 110.0 cm2 (~85.8% screen-to-body ratio)",
+      "Resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)",
+      "": "2 inches rear display"
+    },
+    "PLATFORM": {
+      "OS": "Android 16",
+      "Chipset": "Mediatek Helio G81 Ultra (12 nm)",
+      "CPU": "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+      "GPU": "Mali-G52 MC2"
+    },
+    "MEMORY": {
+      "Card slot": "No",
+      "Internal": "128GB 6GB RAM, 128GB 8GB RAM"
+    },
+    "MAIN CAMERA": {
+      "Single": "50 MP",
+      "Features": "LED flash",
+      "Video": "1080p@30fps"
+    },
+    "SELFIE CAMERA": {
+      "Single": "5 MP",
+      "Video": "1080p@30fps"
+    },
+    "SOUND": {
+      "Loudspeaker": "Yes",
+      "3.5mm jack": "No"
+    },
+    "COMMS": {
+      "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+      "Bluetooth": "Yes",
+      "Positioning": "GPS, GALILEO, GLONASS, BDS",
+      "NFC": "Yes (market/region dependent)",
+      "Radio": "Unspecified",
+      "USB": "USB Type-C 2.0, OTG"
+    },
+    "FEATURES": {
+      "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+    },
+    "BATTERY": {
+      "Type": "Si/C Li-Po 7000 mAh",
+      "Charging": "45W wired"
+    },
+    "MISC": {
+      "Colors": "Orange, Gray, White",
+      "Price": "About 190 EUR"
+    }
+  }
+}
